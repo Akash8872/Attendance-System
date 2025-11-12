@@ -1,0 +1,7 @@
+1,Akash,Present,CSE
+3,Ravi,Present,CSE
+5,Simran,Present,CSE
+7,Aarti,Present,EEE
+9,Manish,Present,ECE
+11,Ankit,Present,CSE
+13,Nikhil,Present,CSE
